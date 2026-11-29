@@ -133,3 +133,4 @@ None; this package neither assembles nor sends a provider request.
 `apps/web/tests/` has no coverage of this package: its runtime behavior needs a full Web profile (model selection, input triggers, and the composer chain), which the jsdom bench does not assemble. The pane body's phase derivation and the layout model both have direct coverage instead.
 
 </details>
+Multi-SA PR 链路已验证（2026-11-29）
